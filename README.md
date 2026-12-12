@@ -201,6 +201,7 @@ A JSON file stored in ADLS drives the whole pipeline 👇
 ### ⭐ If you found this project helpful, give it a star! ⭐
 
 👨‍💻 Made with ❤️ by **[Raju Patel](https://github.com/rajupatel07)**
+
 🚕 💨 *Happy Data Engineering!*
 
 </div>
