@@ -196,10 +196,6 @@ A JSON file stored in ADLS drives the whole pipeline 👇
 
 ---
 
-## 🙏 Credits
-
-🎥 Built by following the **[Azure End-To-End Data Engineering Project](https://www.youtube.com/watch?v=0GTZ-12hYtU)** tutorial on YouTube.
-
 <div align="center">
 
 ### ⭐ If you found this project helpful, give it a star! ⭐
